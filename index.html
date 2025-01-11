@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalman Tracker Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Kalman Tracker Lab</h1>
+      <p>2D target tracking under noisy measurements with a live constant-velocity Kalman filter.</p>
+    </header>
+
+    <section class="controls">
+      <button id="toggle">Pause</button>
+      <button id="reset">Reset Track</button>
+      <label>Measurement Noise <input id="measNoise" type="range" min="2" max="40" value="15" /></label>
+      <label>Process Noise <input id="procNoise" type="range" min="0.01" max="2" step="0.01" value="0.25" /></label>
+      <label>Target Agility <input id="agility" type="range" min="0" max="100" value="34" /></label>
+      <span id="status">Running</span>
+    </section>
+
+    <canvas id="scene" width="1120" height="620"></canvas>
+    <section id="metrics" class="metrics"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
